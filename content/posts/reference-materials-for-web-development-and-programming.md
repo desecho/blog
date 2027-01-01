@@ -10,7 +10,6 @@ keywords: web development, reference, javascript, python, django, css, regex
 
 - [Superhero.js](http://superherojs.com) — A collection of the best articles, videos, and presentations on "Creating, testing and maintaining a large JavaScript codebase".
 - [JavaScript: The Good Parts](http://gnab.github.io/js-workshop/)
-- [JavaScript. The Right Way](http://jstherightway.org/)
 - [A re-introduction to JavaScript (JS Tutorial)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 - [JS Must Watch](https://github.com/bolshchikov/js-must-watch)
 

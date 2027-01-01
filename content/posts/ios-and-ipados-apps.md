@@ -13,7 +13,7 @@ keywords: ios, ipados, apps, applications, programs
 - [Google Gemini](https://apps.apple.com/ca/app/google-gemini/id6477489729) - Your AI assistant from Google
 - [Claude by Anthropic](https://apps.apple.com/ca/app/claude-by-anthropic/id6473753684) - AI assistant for life and work
 - [Meta AI – Assistant & glasses](https://apps.apple.com/ca/app/meta-ai-assistant-glasses/id1558240027)
-- [Microsoft Copilot](https://apps.apple.com/ca/app/microsoft-copilot/id6472538445)
+- [Microsoft Copilot](https://apps.apple.com/ca/app/microsoft-copilot/id541164041)
 
 ## Gaming
 
@@ -153,7 +153,6 @@ keywords: ios, ipados, apps, applications, programs
 - [The CW](https://apps.apple.com/us/app/the-cw/id491730359) — [Available only in the US store].
 - [Plex: Movies, TV, Music & More](https://apps.apple.com/ca/app/plex/id383457673) — The streaming app for everyone.
 - [Global TV](https://apps.apple.com/ca/app/global-tv/id404050595) — Watch Full Episodes & Live TV.
-- [Trovo - Live Stream & Games](https://apps.apple.com/ca/app/trovo-live-stream-games/id1498583637) — Gamers Take Center Stage.
 
 ## Music
 
@@ -165,7 +164,6 @@ keywords: ios, ipados, apps, applications, programs
 
 - [Lingvo Dictionary & Translator](https://apps.apple.com/ru/app/lingvo-dictionary-multilingual-translator/id391989146) — [Available only in the Russian store]. Translate and Learn languages.
 - [Google Translate](https://apps.apple.com/ca/app/google-translate/id414706506) — Translate 108 languages.
-- [Multitran](https://apps.apple.com/ca/app/multitran/id1470678581) — Translation Dictionary.
 
 ## Utils
 
@@ -288,11 +286,6 @@ keywords: ios, ipados, apps, applications, programs
 - [Chrono - Trips and fares](https://apps.apple.com/ca/app/chrono-trips-and-fares/id1261397728)
 
 ## Russia
-
-### Social
-
-- [Odnoklassniki: Social network](https://apps.apple.com/ca/app/ok/id398465290) — Messenger, chat, music, video.
-- [VK: social network, messenger](https://apps.apple.com/ca/app/vk/id564177498) — Live chat, business and media.
 
 ### Maps
 
